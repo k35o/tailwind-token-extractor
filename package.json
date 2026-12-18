@@ -46,7 +46,8 @@
     "test": "vp test",
     "typecheck": "tsc --noEmit",
     "check": "vp check",
-    "check:write": "vp check --fix"
+    "check:write": "vp check --fix",
+    "check:fast": "pnpm check && pnpm typecheck && pnpm test"
   },
   "dependencies": {
     "cac": "7.1.1",
